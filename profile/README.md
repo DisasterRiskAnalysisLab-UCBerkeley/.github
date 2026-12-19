@@ -14,6 +14,8 @@ This organization hosts research software and computational resources supporting
 ### Healthcare Infrastructure & Earthquake Emergency Response
 Connecting seismic damage, transportation, hospitals, and patient access.
 
+- **[Accessing acute care hospitals in the San Francisco Bay Area after a major Hayward earthquake](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Hospital-Accessibility-Bay-Area)** — Nature Communications (2025). [Paper](https://doi.org/10.1038/s41467-025-64354-6) | [Code & Data](https://doi.org/10.17603/ds2-pc7z-7227)
+
 ### Transportation Infrastructure & Mobility
 Understanding mobility, access, and infrastructure disruption during disasters.
 
