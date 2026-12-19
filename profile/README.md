@@ -15,6 +15,7 @@ This organization hosts research software and computational resources supporting
 Connecting seismic damage, transportation, hospitals, and patient access.
 
 - **[Accessing acute care hospitals in the San Francisco Bay Area after a major Hayward earthquake](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Hospital-Accessibility-Bay-Area)** — Nature Communications (2025). [Paper](https://doi.org/10.1038/s41467-025-64354-6) | [Code & Data](https://doi.org/10.17603/ds2-pc7z-7227)
+- **[A Performance-Based Earthquake Fatality Modeling Framework Using Collapse Volume Ratios](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Fatality-CollapseVolumeRatio)** — Earthquake Spectra (2026). [Paper](https://doi.org/10.1002/esp4.70057) | [Code & Data](https://doi.org/10.17603/ds2-kv4c-db15)
 
 ### Transportation Infrastructure & Mobility
 Understanding mobility, access, and infrastructure disruption during disasters.
