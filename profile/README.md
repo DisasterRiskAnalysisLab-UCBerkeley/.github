@@ -25,6 +25,8 @@ Connecting seismic damage, transportation, hospitals, and patient access.
 
 Understanding mobility, access, and infrastructure disruption during disasters.
 
+- **[Investigating post-earthquake hospital transportation for casualties through agent-based modeling](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/post-earthquake-hospital-transportation)** — Earthquake Spectra (2025). [Paper](https://doi.org/10.1177/87552930251328386) | [Code & Data](https://doi.org/10.5281/zenodo.11500833)
+
 ### Energy Infrastructure
 
 Modeling power-system damage, outages, recovery, and distributed resilience.
