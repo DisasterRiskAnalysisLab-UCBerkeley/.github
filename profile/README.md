@@ -29,6 +29,8 @@ Understanding mobility, access, and infrastructure disruption during disasters.
 
 Modeling power-system damage, outages, recovery, and distributed resilience.
 
+- **[Stochastic modeling of solar irradiance during hurricanes](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay)** — Stochastic Environmental Research and Risk Assessment (2022). [Paper](https://doi.org/10.1007/s00477-021-02154-2) | [Code](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay)
+
 ### Housing Infrastructure & Community Resilience
 
 Studying housing vulnerability, adaptation, and recovery.
