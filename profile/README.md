@@ -12,24 +12,31 @@ We develop scalable probabilistic and AI methods for infrastructure risk and res
 This organization hosts research software and computational resources supporting the reproducibility of our scientific publications.
 
 ### Healthcare Infrastructure & Earthquake Emergency Response
+
 Connecting seismic damage, transportation, hospitals, and patient access.
 
-- **[Accessing acute care hospitals in the San Francisco Bay Area after a major Hayward earthquake](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Hospital-Accessibility-Bay-Area)** — Nature Communications (2025). [Paper](https://doi.org/10.1038/s41467-025-64354-6) | [Code & Data](https://doi.org/10.17603/ds2-pc7z-7227)
 - **[A Performance-Based Earthquake Fatality Modeling Framework Using Collapse Volume Ratios](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Fatality-CollapseVolumeRatio)** — Earthquake Spectra (2026). [Paper](https://doi.org/10.1002/esp4.70057) | [Code & Data](https://doi.org/10.17603/ds2-kv4c-db15)
 
+- **[Accessing acute care hospitals in the San Francisco Bay Area after a major Hayward earthquake](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Hospital-Accessibility-Bay-Area)** — Nature Communications (2025). [Paper](https://doi.org/10.1038/s41467-025-64354-6) | [Code & Data](https://doi.org/10.17603/ds2-pc7z-7227)
+
+- **[Effective plans for hospital system response to earthquake emergencies](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Hospital-Emergency-Response-Lima)** — Nature Communications (2020). [Paper](https://doi.org/10.1038/s41467-020-18072-w) | [Code & Data](https://purl.stanford.edu/dp530wq8437)
 
 ### Transportation Infrastructure & Mobility
+
 Understanding mobility, access, and infrastructure disruption during disasters.
 
 ### Energy Infrastructure
+
 Modeling power-system damage, outages, recovery, and distributed resilience.
 
 ### Housing Infrastructure & Community Resilience
+
 Studying housing vulnerability, adaptation, and recovery.
 
 ### Computational Methods, Scientific AI & Digital Twins
+
 Developing scalable methods for rare-event analysis, uncertainty, optimization, and infrastructure digital twins.
 
 - **[Probabilistic space- and time-interaction modeling of mainshock earthquake rupture occurrence](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Rupture-Space-Time)** — Bulletin of the Seismological Society of America (2020). [Paper](https://doi.org/10.1785/0120180220) | [Code & Data](https://purl.stanford.edu/fk828tc8567)
-- **Modeling spatially correlated spectral accelerations at multiple periods using principal component analysis and geostatistics** — Earthquake Engineering & Structural Dynamics (2018). [Paper](https://doi.org/10.1002/eqe.3007) | [Code](https://github.com/bakerjw/Spatial_PCA)
 
+- **Modeling spatially correlated spectral accelerations at multiple periods using principal component analysis and geostatistics** — Earthquake Engineering & Structural Dynamics (2018). [Paper](https://doi.org/10.1002/eqe.3007) | [Code](https://github.com/bakerjw/Spatial_PCA)
