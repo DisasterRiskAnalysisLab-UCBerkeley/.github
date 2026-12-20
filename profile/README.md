@@ -29,6 +29,8 @@ Understanding mobility, access, and infrastructure disruption during disasters.
 
 Modeling power-system damage, outages, recovery, and distributed resilience.
 
+- **[Bayesian updating of solar panel fragility curves and implications of higher panel strength for solar generation resilience](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Hurricane-SolarPanel-Fragility)** — Reliability Engineering & System Safety (2023). [Paper](https://doi.org/10.1016/j.ress.2022.108896) | [Code & Data](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Hurricane-SolarPanel-Fragility)
+
 - **[Stochastic modeling of solar irradiance during hurricanes](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay)** — Stochastic Environmental Research and Risk Assessment (2022). [Paper](https://doi.org/10.1007/s00477-021-02154-2) | [Code](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ghi-hurricane-decay)
 
 ### Housing Infrastructure & Community Resilience
