@@ -43,6 +43,8 @@ Studying housing vulnerability, adaptation, and recovery.
 
 Developing scalable methods for rare-event analysis, uncertainty, optimization, and infrastructure digital twins.
 
+- **[Fast probabilistic seismic hazard analysis through adaptive importance sampling](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ais_psha)** — Bulletin of the Seismological Society of America (2025). [Paper](https://doi.org/10.1785/0120240153) | [Code](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/ais_psha)
+
 - **[Bayesian parameter estimation for space and time interacting earthquake rupture model using historical and physics-based simulated earthquake catalogs](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Bayesian-Earthquake-Rupture-Model)** — Bulletin of the Seismological Society of America (2021). [Paper](https://doi.org/10.1785/0120210013) | [Code](https://purl.stanford.edu/mf336sw2626) | [Data](https://purl.stanford.edu/by735ng7322)
 
 - **[Probabilistic space- and time-interaction modeling of mainshock earthquake rupture occurrence](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Earthquake-Rupture-Space-Time)** — Bulletin of the Seismological Society of America (2020). [Paper](https://doi.org/10.1785/0120180220) | [Code & Data](https://purl.stanford.edu/fk828tc8567)
