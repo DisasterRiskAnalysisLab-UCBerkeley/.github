@@ -43,6 +43,8 @@ Modeling power-system damage, outages, recovery, and distributed resilience.
 
 Studying housing vulnerability, adaptation, and recovery.
 
+- **[When recovery becomes infeasible: A Markov model of housing abandonment risk in flood-prone areas](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Flood-Housing-Abandonment-Risk)** — Earth's Future (2026). [Paper](https://doi.org/10.1029/2025EF007958) | [Code & Data](https://doi.org/10.5281/zenodo.19504068)
+
 ### Computational Methods, Scientific AI & Digital Twins
 
 Developing scalable methods for rare-event analysis, uncertainty, optimization, and infrastructure digital twins.
