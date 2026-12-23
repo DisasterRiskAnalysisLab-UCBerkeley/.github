@@ -46,6 +46,8 @@ Modeling power-system damage, outages, recovery, and distributed resilience.
 Studying housing vulnerability, adaptation, and recovery.
 
 - **[When recovery becomes infeasible: A Markov model of housing abandonment risk in flood-prone areas](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Flood-Housing-Abandonment-Risk)** — Earth's Future (2026). [Paper](https://doi.org/10.1029/2025EF007958) | [Code & Data](https://doi.org/10.5281/zenodo.19504068)
+  
+- **[Prioritizing urban areas for the deployment of hyperlocal flood sensors using stakeholder elicitation and risk analysis](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/nyc-flood-sensor-prioritization)** — Natural Hazards Review (2025). [Paper](https://doi.org/10.1061/NHREFO.NHENG-2280) | [Code & Data](https://github.com/DisasterRiskAnalysisLab-UCBerkeley/nyc-flood-sensor-prioritization)
 
 ### Computational Methods, Scientific AI & Digital Twins
 
